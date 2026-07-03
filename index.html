@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .contenedor, .contenedor2, .contenedor3{
+            border: 2px solid red;
+        }
+
+        input{
+            display: inline;
+        }
+
+        article{
+            width: 100px;
+            height: 100px;
+            border: 1px solid blue;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .contenedor article{
+            display: inline;
+        }
+
+
+        .contenedor2 article{
+            display: inline;
+        }
+
+
+        .contenedor3 article{
+            display: inline-block;
+        }
+
+        .contenedor4 article{
+            display: table-cell;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="contenedor flex-direction1" >
+        <div class="datos-entrada">
+
+        <input type="text" name="num1" id="num1">
+        <input type="text" name="num2" id="num2">
+
+        </div>
+
+        <div class="botones">
+
+        <button id="btn-sumar">Sumar</button>
+        <button id="Restar">Restar</button>
+        <button id="Multiplicar">Multiplicar</button>
+        <button id="Dividir">Dividir</button>
+    
+        </div>
+
+    <div class="datos respuestas">
+
+    <input type="text" name="resultado" id="resultado" readonly>
+
+    </div>
+
+    </div>
+
+    <div class="contenedor2 flex-direction1">
+
+        <article>UNO</article>
+        <article>DOS</article>
+        <article>TRES</article>
+        <article>CUATRO</article>
+
+    </div>
+
+    <div class="contenedor3 ">
+
+        <article>UNO</article>
+        <article>DOS</article>
+        <article>TRES</article>
+        <article>CUATRO</article>
+
+    </div>
+
+    <div class="contenedor4">
+
+        <article>UNO</article>
+        <article>DOS</article>
+        <article>TRES</article>
+        <article>CUATRO</article>
+
+    </div>
+    
+    <script>
+        function operacionSumar(){
+
+            var num1 = 0;
+            var num2 = 0;
+
+            num1 = Number(document.getElementById("num1").value);
+            num2 = Number(document.getElementById("num2").value);
+
+            var resultado = num1 + num2;
+        }
+
+            var resultado = num1 + num2;
+            document.getElementById("resultado").value = resultado;
+
+            var btnSumar = document.getElementById("btn-sumar");
+            btnSumar.addEventListener("click", operacionSumar);
+            
+    </script>
+
+
+
+</body>
+</html>
